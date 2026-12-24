@@ -1,0 +1,10 @@
+{
+  "regions": [
+    "jutland"
+  ],
+  "language": "da",
+  "periodFrom": "2027-05-01",
+  "periodTo": "2027-06-15",
+  "stayDuration": "short",
+  "maxItems": 50
+}

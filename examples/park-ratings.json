@@ -1,0 +1,9 @@
+{
+  "searchType": "parks",
+  "countries": [
+    "germany",
+    "belgium"
+  ],
+  "sortBy": "name",
+  "maxItems": 50
+}

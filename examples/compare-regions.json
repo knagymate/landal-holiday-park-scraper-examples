@@ -1,0 +1,14 @@
+{
+  "searchType": "parks",
+  "regions": [
+    "gelderland",
+    "drenthe"
+  ],
+  "checkIn": "2027-03-12",
+  "checkOut": "2027-03-15",
+  "accommodationTypes": [
+    "bungalow"
+  ],
+  "adults": 4,
+  "maxItems": 50
+}

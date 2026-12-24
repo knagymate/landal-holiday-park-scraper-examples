@@ -1,0 +1,13 @@
+{
+  "searchType": "parks",
+  "countries": [
+    "netherlands"
+  ],
+  "periodFrom": "2027-07-01",
+  "periodTo": "2027-08-31",
+  "stayDuration": "week",
+  "adults": 2,
+  "children": 2,
+  "sortBy": "price_low_to_high",
+  "maxItems": 50
+}

@@ -1,0 +1,17 @@
+{
+  "countries": [
+    "netherlands"
+  ],
+  "comfortLevels": [
+    "luxury",
+    "extra_luxury"
+  ],
+  "accommodationFeatures": [
+    "sauna"
+  ],
+  "pets": 1,
+  "periodFrom": "2027-04-01",
+  "periodTo": "2027-04-30",
+  "sortBy": "price_high_to_low",
+  "maxItems": 50
+}

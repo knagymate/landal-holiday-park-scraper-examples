@@ -1,0 +1,61 @@
+listingType,name,parkName,address.region,address.country,comfortLevel,bedrooms,bathrooms,areaM2,buildingType,reviewScore,reviewCount,totalPrice,rentalPrice,pricePerNight,priceCurrency,checkIn,checkOut,nights,adults,children,scrapedAt
+accommodation,4-person apartment,Alpine chalets Chalet Matin,Voralberg (AT),AT,,1,1,50,Apartment building,,,763.2,649,109.03,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,4-person apartment,Alpine chalets Bad Kleinkirchheim,Carinthia (AT),AT,,1,1,50,Apartment building,,,852.6,709,121.8,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,6-person apartment,Alpine chalets Bad Kleinkirchheim,Carinthia (AT),AT,,2,1,70,Apartment building,,,952.6,809,136.09,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,6-person apartment,Alpine chalets Chalet Matin,Voralberg (AT),AT,,2,2,75,Apartment building,,,973.2,859,139.03,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,4-person apartment,Alpine chalets Brandnertal,Voralberg (AT),AT,Comfort,1,1,50,Apartment building,,,1203.2,1089,171.89,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,4-person apartment,Alpine chalets Katschberg,Carinthia (AT),AT,Comfort,1,1,45,Apartment building,,,1215.8,1089,173.69,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,6-person apartment,Alpine chalets Brandnertal,Voralberg (AT),AT,Comfort,2,1,70,Apartment building,,,1273.2,1159,181.89,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,4-person apartment,Alpine chalets Brandnertal,Voralberg (AT),AT,Luxury,1,1,55,Apartment building,,,1313.2,1199,187.6,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,4-person apartment,Alpine chalets Katschberg,Carinthia (AT),AT,Comfort,1,1,55,Apartment building,,,1315.8,1189,187.97,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,8-person apartment,Alpine chalets Chalet Matin,Voralberg (AT),AT,,3,2,100,Apartment building,,,1353.2,1239,193.31,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,6-person apartment,Alpine chalets Brandnertal,Voralberg (AT),AT,Luxury,2,2,85,Apartment building,,,1453.2,1339,207.6,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,8-person apartment,Alpine chalets Bad Kleinkirchheim,Carinthia (AT),AT,,3,2,90,Apartment building,,,1472.6,1329,210.37,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,6-person apartment,Alpine chalets Katschberg,Carinthia (AT),AT,Comfort,2,1,60,Apartment,,,1475.8,1349,210.83,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,4-person apartment,Alpine chalets Hochmontafon,Voralberg (AT),AT,,1,1,50,Apartment building,,,1494,1349,213.43,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,6-person apartment,Alpine chalets Katschberg,Carinthia (AT),AT,Comfort,2,1,65,Apartment,,,1545.8,1419,220.83,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,6-person apartment,Alpine chalets Katschberg,Carinthia (AT),AT,Comfort,2,1,65,Apartment,,,1575.8,1449,225.11,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,6-person apartment - Extra accessible,Alpine chalets Katschberg,Carinthia (AT),AT,Comfort,2,1,65,Apartment,,,1605.8,1479,229.4,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,2-4-person apartment,Alpine chalets Resort Maria Alm,Salzburgerland (AT),AT,Comfort,1,1,54,Apartment building,,,1718.3,1609,245.47,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,4-6-person apartment,Alpine chalets Resort Maria Alm,Salzburgerland (AT),AT,Comfort,2,2,75,Apartment building,,,1828.3,1719,261.19,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,8-person apartment,Alpine chalets Brandnertal,Voralberg (AT),AT,Comfort,3,2,105,Apartment building,,,1843.2,1729,263.31,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,10-person apartment,Alpine chalets Bad Kleinkirchheim,Carinthia (AT),AT,,4,2,115,Apartment building,,,1962.6,1819,280.37,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,10-person chalet,Alpine chalets Bad Kleinkirchheim,Carinthia (AT),AT,Comfort,4,2,115,Stand-alone,,,2052.6,1909,293.23,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,8-person apartment,Alpine chalets Brandnertal,Voralberg (AT),AT,Luxury,3,2,105,Apartment building,,,2153.2,2039,307.6,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,4-6-person apartment,Alpine chalets Resort Maria Alm,Salzburgerland (AT),AT,Luxury,2,2,80,Apartment building,,,2154.5,2109,307.79,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,4-6-person apartment,Alpine chalets Resort Maria Alm,Salzburgerland (AT),AT,Luxury,2,2,80,Apartment building,,,2154.5,2109,307.79,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,6-person apartment,Alpine chalets Hochmontafon,Voralberg (AT),AT,,2,1,65,Apartment building,,,2384,2239,340.57,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,8-person chalet,Alpine chalets Katschberg,Carinthia (AT),AT,Luxury,3,2,105,Stand-alone,,,2525.8,2399,360.83,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,6-8-person apartment,Alpine chalets Resort Maria Alm,Salzburgerland (AT),AT,Luxury,3,2,100,Apartment building,,,3074.5,3029,439.21,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,6-8-person apartment,Alpine chalets Resort Maria Alm,Salzburgerland (AT),AT,Luxury,3,2,100,Apartment building,,,3074.5,3029,439.21,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,6-8-person penthouse,Alpine chalets Resort Maria Alm,Salzburgerland (AT),AT,Luxury,3,2,100,Apartment building,,,3234.5,3189,462.07,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,10-person apartment,Alpine chalets Katschberg,Carinthia (AT),AT,Luxury,4,2,130,Apartment,,,3325.8,3199,475.11,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,8-10-person penthouse,Alpine chalets Resort Maria Alm,Salzburgerland (AT),AT,Luxury,4,3,145,Apartment building,,,4124.5,4079,589.21,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+accommodation,10-person apartment,Alpine chalets Brandnertal,Voralberg (AT),AT,Luxury,4,3,115,Apartment building,,,4403.2,4289,629.03,EUR,2027-03-06,2027-03-13,7,2,2,2026-12-23
+park,Bergresort Winterberg,Bergresort Winterberg,Sauerland (DE),DE,,,,,,4.2,230,372.1,199,124.03,EUR,2027-03-30,2027-04-02,3,2,0,2026-12-23
+park,Breeduyn Village,Breeduyn Village,West Flanders (BE),BE,,,,,,3.9,1337,338.72,119,112.91,EUR,2027-02-12,2027-02-15,3,2,0,2026-12-23
+park,Dormio Resort Eifeler Tor,Dormio Resort Eifeler Tor,Eifel (DE),DE,,,,,,,,383.02,318.74,191.51,EUR,2027-01-11,2027-01-13,2,2,0,2026-12-23
+park,Eifelpark Kronenburger See,Eifelpark Kronenburger See,North Rhine-Westphalia (DE),DE,,,,,,4.2,1141,449.78,245,112.44,EUR,2026-12-23,2026-12-27,4,2,0,2026-12-23
+park,Ferienresort Bad Bentheim,Ferienresort Bad Bentheim,Lower Saxony (DE),DE,,,,,,4.3,3715,319.86,132,106.62,EUR,2027-01-11,2027-01-14,3,2,0,2026-12-23
+park,Ferienresort Cochem,Ferienresort Cochem,Moezel (DE),DE,,,,,,4.1,4697,265.11,93,88.37,EUR,2027-01-05,2027-01-08,3,2,0,2026-12-23
+park,Hansa Park Resort am Meer,Hansa Park Resort am Meer,Sleswig-Holstein (DE),DE,,,,,,4,285,335.75,167,111.92,EUR,2027-02-07,2027-02-10,3,2,0,2026-12-23
+park,Hafendorf Rheinsberg,Hafendorf Rheinsberg,Brandenburg (DE),DE,,,,,,4.3,235,262.7,121,87.57,EUR,2027-02-07,2027-02-10,3,2,0,2026-12-23
+park,Hillview Resort Grandvoir,Hillview Resort Grandvoir,Ardennen (BE),BE,,,,,,4.3,1021,103.85,99,103.85,EUR,2027-01-06,2027-01-07,1,2,0,2026-12-23
+park,Holiday park Arber,Holiday park Arber,Bavarian Forest (DE),DE,,,,,,4.1,428,622.5,569,207.5,EUR,2026-12-23,2026-12-26,3,2,0,2026-12-23
+park,Holiday park Dwergter Sand,Holiday park Dwergter Sand,Oldenburger Munsterland (DE),DE,,,,,,4.3,1867,225.9,179,75.3,EUR,2027-01-11,2027-01-14,3,2,0,2026-12-23
+park,Glamping Neufchâteau,Glamping Neufchâteau,Ardennen (BE),BE,,,,,,4,206,206.9,169,103.45,EUR,2027-04-05,2027-04-07,2,2,0,2026-12-23
+park,Holiday park Hochwald,Holiday park Hochwald,Saar/Hunsrück (DE),DE,,,,,,4.3,2772,226.9,189,75.63,EUR,2027-01-11,2027-01-14,3,2,0,2026-12-23
+park,Holiday park Mont Royal,Holiday park Mont Royal,Moezel (DE),DE,,,,,,4.1,2998,232.9,189,77.63,EUR,2027-01-04,2027-01-07,3,2,0,2026-12-23
+park,Holiday park Mooi Zutendaal,Holiday park Mooi Zutendaal,Belgisch Limburg (BE),BE,,,,,,4.3,3233,278.9,239,69.72,EUR,2027-01-04,2027-01-08,4,2,0,2026-12-23
+park,Glamping Resort Namur Nature,Glamping Resort Namur Nature,Ardennen (BE),BE,,,,,,4.2,957,222.7,189,111.35,EUR,2027-01-04,2027-01-06,2,2,0,2026-12-23
+park,Nature Parc Saint Hubert,Nature Parc Saint Hubert,Ardennen (BE),BE,,,,,,4,362,184.9,149,92.45,EUR,2027-05-10,2027-05-12,2,2,0,2026-12-23
+park,Resort Val de Bois Durbuy,Resort Val de Bois Durbuy,Ardennen (BE),BE,,,,,,3.8,337,264.5,195,132.25,EUR,2027-01-04,2027-01-06,2,2,0,2026-12-23
+park,Holiday park Salztal Paradies,Holiday park Salztal Paradies,Harz (DE),DE,,,,,,4.1,1264,270.4,219,90.13,EUR,2027-01-11,2027-01-14,3,2,0,2026-12-23
+park,Holiday park Sonnenberg,Holiday park Sonnenberg,Moezel (DE),DE,,,,,,4.4,3513,216.9,179,72.3,EUR,2027-01-11,2027-01-14,3,2,0,2026-12-23
+park,Beach park Travemünde,Beach park Travemünde,Oostzee (DE),DE,,,,,,4.5,2274,272.9,229,90.97,EUR,2027-01-11,2027-01-14,3,2,0,2026-12-23
+park,Village l'Eau d'Heure,Village l'Eau d'Heure,Wallonië (BE),BE,,,,,,3.9,2395,201.46,159,100.73,EUR,2027-01-04,2027-01-06,2,2,0,2026-12-23
+park,Village les Gottales,Village les Gottales,Ardennen (BE),BE,,,,,,4.3,616,268.9,219,67.22,EUR,2027-01-04,2027-01-08,4,2,0,2026-12-23
+park,Holiday park Warsberg,Holiday park Warsberg,Saar/Hunsrück (DE),DE,,,,,,4,3116,212.7,179,70.9,EUR,2027-04-05,2027-04-08,3,2,0,2026-12-23
+park,Holiday park Winterberg,Holiday park Winterberg,Sauerland (DE),DE,,,,,,4.4,2456,321.9,269,107.3,EUR,2027-03-30,2027-04-02,3,2,0,2026-12-23
+park,Holiday park Wirfttal,Holiday park Wirfttal,Eifel (DE),DE,,,,,,4,3471,219.9,179,73.3,EUR,2027-01-10,2027-01-13,3,2,0,2026-12-23
+park,Park Eksel,Park Eksel,Belgisch Limburg (BE),BE,,,,,,4.3,1077,186.97,32,186.97,EUR,2027-01-11,2027-01-12,1,2,0,2026-12-23

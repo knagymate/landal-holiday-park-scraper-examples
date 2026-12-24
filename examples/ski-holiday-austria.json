@@ -1,0 +1,14 @@
+{
+  "countries": [
+    "austria"
+  ],
+  "parkLocations": [
+    "in_a_ski_area"
+  ],
+  "checkIn": "2027-03-06",
+  "checkOut": "2027-03-13",
+  "adults": 2,
+  "children": 2,
+  "sortBy": "price_low_to_high",
+  "maxItems": 50
+}
