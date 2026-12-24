@@ -2,20 +2,24 @@
 
 Download prices, availability and accommodation details of Landal GreenParks holiday parks in eight European countries as JSON, CSV or Excel.
 
+Landal GreenParks runs holiday parks with bungalows, villas and other holiday homes.
+
 These examples use the [Landal GreenParks Scraper](https://apify.com/knagymate/landal-scraper), a hosted Actor on Apify. You need a free Apify account and an API token; you don't have to host anything. The repository holds client examples only, the Actor itself runs on Apify.
 
 > **Disclosure:** I am the author and maintainer of this Actor. This project is independent and is not affiliated with or endorsed by Landal GreenParks.
 
 ## What you get
 
-- Total price of the stay, rent only and price per night
-- Arrival and departure date of the priced stay, number of nights and guests
-- Bedrooms, bathrooms, floor area, building type, comfort level and key features
-- Park name, region, country and coordinates
-- Park rating, review count and cheapest stay when you search for parks
-- Links and photo links
+- **Total price of the stay**, rent only and price per night (`totalPrice`, `rentalPrice`, `pricePerNight`)
+- **Arrival and departure date** of the priced stay, number of nights and guests (`checkIn`, `checkOut`, `nights`, `adults`)
+- **Accommodation details**: bedrooms, bathrooms, floor area, building type, comfort level and key features (`bedrooms`, `areaM2`, `comfortLevel`, `features`)
+- **Park** name, region, country and coordinates (`parkName`, `address`, `location`)
+- **Park rating, review count** and cheapest stay when you search for parks (`reviewScore`, `reviewCount`, `cheapestAccommodation`)
+- **Exact dates or a flexible period** (`checkIn`, `periodFrom`, `stayDuration`)
+- **Filters** for country, region, type, wellness, pets, ski areas and more (`countries`, `regions`, `accommodationTypes`)
+- **Links and photo links** (`url`, `images`)
 
-All fields are described in [FIELDS.md](FIELDS.md). [sample/sample.csv](sample/sample.csv) has 60 real rows.
+[FIELDS.md](FIELDS.md) describes every input and output field, with types, defaults and allowed values. [sample/sample.csv](sample/sample.csv) has 60 real rows.
 
 ## Who it is for
 
@@ -101,21 +105,9 @@ python to_csv.py <dataset ID> results.csv
 python to_csv.py <dataset ID> results.xlsx
 ```
 
-## What it costs
-
-You pay per result plus a small start fee. ~1,000 results ≈ $5.00 on the Free plan.
-
-| Results | Free plan | Gold plan and above, about |
-|---|---|---|
-| 50 results | $0.25 | $0.10 |
-| 1,000 results | $5.00 | $2.00 |
-| 10,000 results | $50.00 | $20.00 |
-
-Prices as of December 2026; the [Store page](https://apify.com/knagymate/landal-scraper) always shows the current ones. The examples stop at 50 results, and the quick start scripts also set a $0.50 limit per run.
-
 ## Use cases
 
-Paste one of these inputs into the Actor's JSON input in Apify Console, or use it as the input in the scripts above. The dates are examples, so set your own.
+Paste one of these inputs into the Actor's JSON input in Apify Console, or use it as the input in the scripts above. The dates are examples, so set your own. Every example stops at 50 results or fewer.
 
 | Use case | What it does | Input | Store |
 |---|---|---|---|
@@ -126,11 +118,17 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 | Find luxury stays with a sauna and a dog | Luxury accommodations in the Netherlands that allow pets and match Landal's sauna filter, arrival in April 2027, highest price first. | [luxury-with-dog.json](examples/luxury-with-dog.json) | [Run it](https://apify.com/knagymate/landal-scraper) |
 | Get Danish texts and prices in DKK | Accommodations in Jutland on the Danish website, for a short stay with arrival between 1 May and 15 June 2027. Prices are in Danish kroner. | [danish-prices.json](examples/danish-prices.json) | [Run it](https://apify.com/knagymate/landal-scraper) |
 
+## Integrations
+
+- **Make, Zapier and n8n**: send new prices to Google Sheets, Slack or Airtable and compare `totalPrice` by `accommodationId`.
+- **Apify API**: start runs and read prices from your own code, as in the scripts above.
+- **AI agents**: let an assistant search holiday parks through the [Apify MCP server](https://mcp.apify.com).
+
 ## FAQ
 
 **Can I search by park name or paste a Landal link?** No. You choose countries or regions and add filters. Every row has `parkId` and `parkName`, so you can keep one park in your own code.
 
-**Which dates are used if I leave them empty?** Landal picks an upcoming stay for each result; `checkIn`, `checkOut` and `nights` show which one. For accommodations this is not always the cheapest arrival, also when you set a period. Set `checkIn` and `checkOut` to compare the same dates, or `searchType` to `parks` for the cheapest stay of each park.
+**Which dates are used if I leave them empty?** Landal picks an upcoming stay for each result; `checkIn`, `checkOut` and `nights` show which one. For accommodations this is often not the cheapest arrival. To get the cheapest one, set `periodFrom`, `periodTo` and `sortBy` to `price_low_to_high`. Set `checkIn` and `checkOut` to compare the same dates, or `searchType` to `parks` for the cheapest stay of each park.
 
 **Why is the rating empty?** `reviewScore` and `reviewCount` are only filled when `searchType` is `parks`, and only if the park has a rating. Review texts are not returned.
 
@@ -148,6 +146,10 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 
 - [Landal GreenParks Reviews Scraper](https://apify.com/knagymate/landal-reviews-scraper): guest reviews of Landal parks with sub-ratings.
 - [Pitchup Reviews Scraper](https://apify.com/knagymate/pitchup-reviews-scraper): campsite, glamping and holiday park reviews.
+
+## Support
+
+Found a bug or need another field? Open an issue on the [Issues tab of the Actor](https://apify.com/knagymate/landal-scraper/issues). The [Store page](https://apify.com/knagymate/landal-scraper) also shows the current price.
 
 ## License
 
